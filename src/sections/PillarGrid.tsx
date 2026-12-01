@@ -40,6 +40,12 @@ const pillars = [
     linkText: "Explore Digital Positioning & Web Design",
   },
   {
+    title: "Custom CRM Design",
+    body: "We design and develop customer relationship management systems around the way your business operates, with hosting and support arrangements agreed to fit the work.",
+    href: "/services/custom-crm-design",
+    linkText: "Explore Custom CRM Design",
+  },
+  {
     title: "Career Advisory",
     body: "We advise executives and senior professionals on career decisions, and we help students and early career professionals plan their first steps.",
     href: "/services/career-advisory",
@@ -57,7 +63,7 @@ export const PillarGrid = () => {
               What we do
             </div>
             <h2 className="font-serif text-3xl lg:text-4xl leading-tight text-foreground">
-              Seven capabilities.
+              Eight capabilities.
             </h2>
           </Reveal>
           <Reveal variant="rise" delay={120} className="lg:col-span-7 lg:col-start-6">

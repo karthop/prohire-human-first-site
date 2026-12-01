@@ -22,6 +22,11 @@
     --primary-light: 218 45% 22%;
     --primary-dark: 218 60% 8%;
     --primary-glow: 218 40% 55%;
+    --hero-node: 36 30% 97%;
+    --hero-blue: 212 85% 74%;
+    --hero-warm: 38 38% 64%;
+    --hero-lighting: radial-gradient(ellipse at 78% 22%, hsl(212 60% 45% / 0.22), transparent 62%), linear-gradient(145deg, hsl(218 55% 14%), hsl(220 60% 7%));
+    --internal-header-lighting: radial-gradient(ellipse at 100% 0%, hsl(var(--primary-glow) / 0.2), transparent 65%);
 
     --secondary: 36 22% 92%;
     --secondary-foreground: 218 55% 14%;
@@ -368,21 +373,18 @@
 /* Hero ambient auroras: slow drifting gradients behind the headline */
 .hero-aurora {
   position: absolute;
-  inset: -35%;
+  inset: -8%;
   pointer-events: none;
-  filter: blur(42px);
-  will-change: transform, opacity;
+  will-change: transform;
 }
 .hero-aurora-1 {
   background: radial-gradient(closest-side at 34% 42%, hsl(var(--primary-glow) / 0.82), transparent 68%);
-  animation: hero-aurora-drift-1 16s ease-in-out infinite alternate;
-  mix-blend-mode: screen;
+  animation: hero-aurora-drift-1 32s ease-in-out infinite alternate;
   opacity: 0.95;
 }
 .hero-aurora-2 {
-  background: radial-gradient(closest-side at 64% 58%, hsl(40 55% 55% / 0.34), transparent 66%);
-  animation: hero-aurora-drift-2 22s ease-in-out infinite alternate;
-  mix-blend-mode: screen;
+  background: radial-gradient(closest-side at 74% 58%, hsl(var(--hero-warm) / 0.19), transparent 72%);
+  animation: hero-aurora-drift-2 40s ease-in-out infinite alternate;
 }
 @keyframes hero-aurora-drift-1 {
   0%   { transform: translate3d(-14%, -10%, 0) scale(0.92) rotate(0deg);   opacity: 0.55; }
@@ -397,6 +399,53 @@
 @media (prefers-reduced-motion: reduce) {
   .hero-aurora-1, .hero-aurora-2 { animation: none; }
 }
+
+.hero-ambient-layer { background: var(--hero-lighting); }
+.hero-vignette { background: radial-gradient(ellipse at 30% 45%, transparent 35%, hsl(var(--primary-dark) / 0.5) 100%); }
+.hero-ambient-layer[data-paused="true"] .hero-aurora { animation-play-state: paused; }
+.brush-texture:has(.hero-ambient-layer)::before,
+.brush-texture:has(.hero-ambient-layer)::after { mix-blend-mode: normal; }
+.min-h-screen > section.brush-texture:first-of-type:not(:has(.hero-ambient-layer)) { background-image: var(--internal-header-lighting); }
+.section-wash { background: var(--gradient-subtle); }
+
+/* Isolated CRM concept palettes; never changes the website theme. */
+.crm-concept {
+  --crm-canvas: 160 20% 97%; --crm-surface: 0 0% 100%; --crm-ink: 165 35% 14%;
+  --crm-muted: 165 12% 36%; --crm-edge: 160 18% 82%; --crm-accent: 164 62% 28%;
+  --crm-accent-ink: 0 0% 100%; --crm-tint: 160 28% 91%;
+  background: hsl(var(--crm-canvas)); color: hsl(var(--crm-ink));
+  --card-surface: var(--crm-surface); --card-surface-top: var(--crm-surface);
+  --card-foreground: var(--crm-ink); --card-edge: var(--crm-edge); --card-edge-hover: var(--crm-accent);
+}
+.crm-concept[data-palette="rose"] {
+  --crm-canvas: 345 18% 97%; --crm-ink: 342 30% 16%; --crm-muted: 342 12% 36%;
+  --crm-edge: 342 20% 82%; --crm-accent: 342 58% 36%; --crm-tint: 342 30% 92%;
+}
+.crm-concept[data-palette="cobalt"] {
+  --crm-canvas: 225 23% 9%; --crm-surface: 225 24% 14%; --crm-ink: 210 25% 95%;
+  --crm-muted: 218 20% 73%; --crm-edge: 220 24% 32%; --crm-accent: 192 75% 65%;
+  --crm-accent-ink: 225 35% 10%; --crm-tint: 220 24% 19%;
+}
+.crm-concept h1, .crm-concept h2, .crm-concept h3 { font-family: 'Inter', sans-serif; letter-spacing: 0; }
+.crm-concept .crm-surface { background: hsl(var(--crm-surface)); border: 1px solid hsl(var(--crm-edge)); }
+.crm-concept .crm-muted { color: hsl(var(--crm-muted)); }
+.crm-concept .crm-tint { background: hsl(var(--crm-tint)); }
+.crm-concept .crm-accent { color: hsl(var(--crm-accent)); }
+.crm-concept .crm-command { background: hsl(var(--crm-accent)); color: hsl(var(--crm-accent-ink)); }
+.crm-concept .crm-nav { color: hsl(var(--crm-muted)); }
+.crm-concept .crm-nav[aria-pressed="true"] { background: hsl(var(--crm-tint)); color: hsl(var(--crm-ink)); }
+.crm-concept input { background: hsl(var(--crm-surface)); color: hsl(var(--crm-ink)); border-color: hsl(var(--crm-edge)); }
+.crm-concept .crm-progress { height: 0.5rem; background: hsl(var(--crm-tint)); }
+.crm-concept .crm-progress > span { display: block; height: 100%; background: hsl(var(--crm-accent)); }
+.crm-concept .crm-progress-1 { width: 84%; }
+.crm-concept .crm-progress-2 { width: 62%; }
+.crm-concept .crm-progress-3 { width: 41%; }
+.crm-concept progress { accent-color: hsl(var(--crm-accent)); }
+.crm-concept progress::-webkit-progress-bar { background: hsl(var(--crm-tint)); }
+.crm-concept progress::-webkit-progress-value { background: hsl(var(--crm-accent)); }
+.crm-concept progress::-moz-progress-bar { background: hsl(var(--crm-accent)); }
+.crm-preview { height: 12rem; overflow: hidden; }
+.crm-preview .crm-surface { box-shadow: none; }
 
 /* Dimensional card system.
    Every card shares one look and one hover response: resting border and layered shadow,

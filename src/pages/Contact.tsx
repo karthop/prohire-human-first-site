@@ -85,7 +85,7 @@ export default function Contact() {
                   href="mailto:cbetz@prohireresources.com"
                   className="text-foreground border-b border-foreground/30 pb-0.5 hover:border-foreground transition-colors"
                 >
-                  cbetz@prohireresources.com
+                  Chris Betz
                 </a>
                 .
               </p>
@@ -187,6 +187,7 @@ export default function Contact() {
                   <SelectItem value="hr-talent-leadership">HR &amp; talent leadership support</SelectItem>
                   <SelectItem value="revenue-operational-acceleration">Revenue &amp; operational acceleration</SelectItem>
                   <SelectItem value="digital-positioning">Digital positioning &amp; web design</SelectItem>
+                  <SelectItem value="custom-crm-design">Custom CRM Design</SelectItem>
                   <SelectItem value="career-advisory">Career advisory (individual)</SelectItem>
                   <SelectItem value="partnership">Partnership / referral</SelectItem>
                   <SelectItem value="general">General inquiry</SelectItem>

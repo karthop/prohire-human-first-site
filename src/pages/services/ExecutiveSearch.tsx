@@ -74,7 +74,9 @@ export default function ExecutiveSearch() {
                 Recruiting &amp; Talent Delivery
               </Link>
               , which covers professional recruiting, contract hiring, embedded recruiting
-              support, and functional team buildouts.
+              support, and functional team buildouts. Its{" "}
+              <Link to="/services/recruiting#recruiting-hiring-support" className="underline hover:text-foreground transition-colors">Recruiting &amp; Hiring Support</Link>{" "}
+              also covers role planning, candidate evaluation, and offer support within the agreed scope.
             </>
           ),
         },

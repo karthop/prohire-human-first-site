@@ -27,6 +27,8 @@ const staticEntries: SitemapEntry[] = [
   { path: "/services/revenue-operational-acceleration", changefreq: "monthly", priority: "0.7" },
   { path: "/services/career-advisory", changefreq: "monthly", priority: "0.7" },
   { path: "/services/digital-positioning", changefreq: "monthly", priority: "0.7" },
+  { path: "/services/custom-crm-design", changefreq: "monthly", priority: "0.7" },
+  { path: "/services/private-equity", changefreq: "monthly", priority: "0.7" },
   { path: "/industries", changefreq: "monthly", priority: "0.6" },
   { path: "/what-were-seeing", changefreq: "weekly", priority: "0.7" },
   { path: "/contact", changefreq: "monthly", priority: "0.8" },

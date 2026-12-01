@@ -28,6 +28,7 @@ export const Footer = () => {
               <li><Link to="/services/hr-support-advisory" className="text-primary-foreground/85 hover:text-primary-foreground transition-colors">HR &amp; Talent Leadership Support</Link></li>
               <li><Link to="/services/revenue-operational-acceleration" className="text-primary-foreground/85 hover:text-primary-foreground transition-colors">Revenue &amp; Operational Acceleration</Link></li>
               <li><Link to="/services/digital-positioning" className="text-primary-foreground/85 hover:text-primary-foreground transition-colors">Digital Positioning &amp; Web Design</Link></li>
+              <li><Link to="/services/custom-crm-design" className="text-primary-foreground/85 hover:text-primary-foreground transition-colors">Custom CRM Design</Link></li>
               <li><Link to="/services/career-advisory" className="text-primary-foreground/85 hover:text-primary-foreground transition-colors">Career Advisory</Link></li>
             </ul>
           </div>

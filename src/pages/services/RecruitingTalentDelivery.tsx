@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { ServiceTemplate } from "@/sections/ServiceTemplate";
+import { RecruitingHiringSupport } from "@/sections/RecruitingHiringSupport";
 
 export default function RecruitingTalentDelivery() {
   return (
@@ -70,6 +71,7 @@ export default function RecruitingTalentDelivery() {
           ),
         },
       ]}
+      additionalContent={<RecruitingHiringSupport />}
       rolesEyebrow="Where we recruit"
       rolesHeading="Recruiting specialties."
       rolesWeLeadOn={[

@@ -11,6 +11,7 @@ const services = [
   { to: "/services/hr-support-advisory", label: "HR & Talent Leadership Support" },
   { to: "/services/revenue-operational-acceleration", label: "Revenue & Operational Acceleration" },
   { to: "/services/digital-positioning", label: "Digital Positioning & Web Design" },
+  { to: "/services/custom-crm-design", label: "Custom CRM Design" },
   { to: "/services/career-advisory", label: "Career Advisory" },
 ];
 
@@ -112,7 +113,7 @@ export const Navigation = () => {
         </div>
 
         {isOpen && (
-          <div className="w-full lg:absolute lg:right-0 lg:top-full lg:w-80 lg:border lg:shadow-lg border-t lg:border-t border-border bg-background py-6 lg:px-6">
+          <div className="w-full max-h-[calc(100dvh-5rem)] overflow-y-auto lg:absolute lg:right-0 lg:top-full lg:w-80 lg:border lg:shadow-lg border-t lg:border-t border-border bg-background py-6 lg:px-6">
             <div className="flex flex-col gap-5">
               {primary.map((l) =>
                 l.children ? (

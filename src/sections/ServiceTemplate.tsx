@@ -63,6 +63,7 @@ interface Props {
   ctaBody?: string;
   seoTitle: string;
   seoDescription: string;
+  additionalContent?: React.ReactNode;
 }
 
 export const ServiceTemplate = ({
@@ -91,6 +92,7 @@ export const ServiceTemplate = ({
   ctaBody = "Send us a short summary of your situation. We will respond with a candid view of how, and whether, we can help.",
   seoTitle,
   seoDescription,
+  additionalContent,
 }: Props) => {
   return (
     <div className="min-h-screen pt-20 bg-background">
@@ -213,6 +215,8 @@ export const ServiceTemplate = ({
           </div>
         </div>
       </section>
+
+      {additionalContent}
 
       {/* Disciplines */}
       {disciplines && disciplines.length > 0 && (

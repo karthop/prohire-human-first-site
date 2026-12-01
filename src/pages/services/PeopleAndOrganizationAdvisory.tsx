@@ -121,7 +121,9 @@ export default function PeopleAndOrganizationAdvisory() {
                 Recruiting &amp; Talent Delivery
               </Link>
               . That service covers direct-hire, contract, and contract-to-hire recruiting,
-              embedded recruiting support, and functional team buildouts.
+              embedded recruiting support, and functional team buildouts. See{" "}
+              <Link to="/services/recruiting#recruiting-hiring-support" className="underline hover:text-foreground transition-colors">Recruiting &amp; Hiring Support</Link>{" "}
+              for planning, screening, and hiring support within the agreed engagement.
             </>
           ),
         },

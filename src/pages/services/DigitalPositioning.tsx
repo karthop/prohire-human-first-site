@@ -679,6 +679,13 @@ export default function DigitalPositioning() {
         </div>
       </section>
 
+      <section className="py-12 border-y border-border bg-secondary/40">
+        <div className="container-editorial grid lg:grid-cols-12 gap-8">
+          <h2 className="lg:col-span-4 font-serif text-2xl lg:text-3xl">Beyond the public-facing website.</h2>
+          <p className="lg:col-span-8 text-muted-foreground text-lg leading-relaxed">When the need is managing customer relationships, sales activity, and internal workflows, that work runs through <Link to="/services/custom-crm-design" className="underline text-foreground">Custom CRM Design</Link>. It is a separate capability, designed around how your team operates.</p>
+        </div>
+      </section>
+
       <FaqList items={faq} />
 
       <CTABand

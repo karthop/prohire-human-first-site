@@ -53,6 +53,14 @@ const capabilities = [
     href: "/services/digital-positioning",
   },
   {
+    eyebrow: "Custom CRM Design",
+    title: "Custom CRM Design",
+    what: "We design and develop customer relationship management systems around a client's contacts, sales processes, workflows, and reporting needs. Hosting, maintenance, and ongoing support are agreed as part of the engagement.",
+    who: "Business owners and teams whose customer information and daily work no longer fit their existing software or spreadsheets.",
+    when: "Use this capability when your business needs a system built around its operations rather than a predetermined software template.",
+    href: "/services/custom-crm-design",
+  },
+  {
     eyebrow: "Career Advisory",
     title: "Career Advisory",
     what: "We advise individuals on career decisions, positioning, and personal LinkedIn strategy. The page covers two service paths, Executive Career Advisory and Early Career Strategy.",
@@ -67,7 +75,7 @@ export default function ServicesIndex() {
     <div className="min-h-screen pt-20 bg-background">
       <Seo
         title="Capabilities | proHIRE resources"
-        description="Executive search and leadership advisory, private equity and advisors, recruiting and talent delivery, HR and talent leadership support, revenue and operational acceleration, career advisory, and digital positioning and web design."
+        description="Eight capabilities: executive search, private equity, recruiting, HR and talent leadership, revenue and operations, digital positioning and web design, Custom CRM Design, and career advisory."
       />
 
       <section className="bg-primary text-primary-foreground brush-texture">
@@ -76,7 +84,7 @@ export default function ServicesIndex() {
             Capabilities
           </div>
           <h1 className="font-serif text-4xl lg:text-6xl leading-[1.1] max-w-4xl">
-            We Provide Seven Capabilities for Companies, Investors, and Professionals.
+            We Provide Eight Capabilities for Companies, Investors, and Professionals.
           </h1>
           <p className="mt-8 text-lg text-primary-foreground/85 font-normal max-w-3xl leading-relaxed">
             Each capability below explains what we provide, who it supports, and when a
@@ -113,6 +121,7 @@ export default function ServicesIndex() {
                       What we provide
                     </div>
                     <p className="text-foreground font-normal leading-relaxed">{c.what}</p>
+                    {c.href === "/services/recruiting" && <p className="mt-3 text-muted-foreground leading-relaxed">See <Link className="underline text-foreground" to="/services/recruiting#recruiting-hiring-support">Recruiting &amp; Hiring Support</Link> for role planning, candidate evaluation, and support through the offer and transition.</p>}
                   </div>
                   <div>
                     <div className="text-xs uppercase tracking-[0.15em] text-muted-foreground mb-2">

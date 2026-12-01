@@ -29,6 +29,8 @@ const RecruitingTalentDelivery = lazy(() => import("./pages/services/RecruitingT
 const CareerAdvisory = lazy(() => import("./pages/services/CareerAdvisory"));
 const DigitalPositioning = lazy(() => import("./pages/services/DigitalPositioning"));
 const PrivateEquity = lazy(() => import("./pages/services/PrivateEquity"));
+const CustomCrmDesign = lazy(() => import("./pages/services/CustomCrmDesign"));
+const CrmConcept = lazy(() => import("./pages/CrmConcept"));
 const ClientDashboard = lazy(() => import("./pages/ClientDashboard"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 import { ReeceWidget } from "@/components/assistant/ReeceWidget";
@@ -125,6 +127,8 @@ const App = () => (
               <Route path="/services/career-advisory" element={<PageTransition><CareerAdvisory /></PageTransition>} />
               <Route path="/services/digital-positioning" element={<PageTransition><DigitalPositioning /></PageTransition>} />
               <Route path="/services/private-equity" element={<PageTransition><PrivateEquity /></PageTransition>} />
+              <Route path="/services/custom-crm-design" element={<PageTransition><CustomCrmDesign /></PageTransition>} />
+              <Route path="/crm-examples/:example" element={<PageTransition><CrmConcept /></PageTransition>} />
               <Route path="/services/the-first-move" element={<LegacyRedirect to={legacyRedirects["/services/the-first-move"]} />} />
               <Route path="/industries" element={<PageTransition><Industries /></PageTransition>} />
               <Route path="/approach" element={<PageTransition><Approach /></PageTransition>} />
