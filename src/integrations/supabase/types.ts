@@ -21,6 +21,7 @@ export type Database = {
           seasonal_message_text: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           seasonal_message_enabled?: boolean
@@ -39,15 +40,16 @@ export type Database = {
         Row: {
           created_at: string
           id: string
-          messages: Json
+          messages: NonNullable<Json>
           session_id: string
           updated_at: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
-          messages?: Json
+          messages?: NonNullable<Json>
           session_id: string
           updated_at?: string
           user_id?: string | null
@@ -55,7 +57,7 @@ export type Database = {
         Update: {
           created_at?: string
           id?: string
-          messages?: Json
+          messages?: NonNullable<Json>
           session_id?: string
           updated_at?: string
           user_id?: string | null
@@ -74,6 +76,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           category?: string | null
           content: string
@@ -105,6 +108,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
