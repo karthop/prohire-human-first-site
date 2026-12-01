@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
 import { Reveal } from "@/components/motion/Reveal";
-import { GridFill } from "@/components/GridFill";
 
 const pillars = [
   {
@@ -58,11 +57,11 @@ export const PillarGrid = () => {
               What we do
             </div>
             <h2 className="font-serif text-3xl lg:text-4xl leading-tight text-foreground">
-              Six capabilities.
+              Seven capabilities.
             </h2>
           </Reveal>
           <Reveal variant="rise" delay={120} className="lg:col-span-7 lg:col-start-6">
-            <p className="text-lg text-muted-foreground leading-relaxed font-light">
+            <p className="text-lg text-muted-foreground leading-relaxed font-normal">
               Chris Betz leads every engagement and brings in qualified recruiters and
               specialists when a project requires additional capacity. Start with the
               capability that matches your situation, or review all of them on the{" "}
@@ -77,17 +76,17 @@ export const PillarGrid = () => {
           </Reveal>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-border">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {pillars.map((p, i) => (
             <Reveal key={p.title} delay={i * 80} variant="rise" className="h-full">
               <Link
                 to={p.href}
-                className="group bg-background p-8 lg:p-8 hover:bg-secondary/50 transition-colors duration-500 flex flex-col h-full"
+                className="group card-interactive p-8 lg:p-8 flex flex-col h-full"
               >
                 <h3 className="font-serif text-xl lg:text-2xl leading-snug text-foreground mb-4 transition-colors duration-300 group-hover:text-accent">
                   {p.title}
                 </h3>
-                <p className="text-muted-foreground leading-relaxed font-light flex-1">
+                <p className="text-muted-foreground leading-relaxed font-normal flex-1">
                   {p.body}
                 </p>
                 <div className="link-arrow mt-8 text-sm font-medium text-foreground leading-relaxed">
@@ -97,7 +96,6 @@ export const PillarGrid = () => {
               </Link>
             </Reveal>
           ))}
-          <GridFill items={pillars.length} md={2} lg={3} />
         </div>
       </div>
     </section>

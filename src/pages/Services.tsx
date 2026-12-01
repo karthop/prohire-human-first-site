@@ -78,7 +78,7 @@ export default function ServicesIndex() {
           <h1 className="font-serif text-4xl lg:text-6xl leading-[1.1] max-w-4xl">
             We Provide Seven Capabilities for Companies, Investors, and Professionals.
           </h1>
-          <p className="mt-8 text-lg text-primary-foreground/85 font-light max-w-3xl leading-relaxed">
+          <p className="mt-8 text-lg text-primary-foreground/85 font-normal max-w-3xl leading-relaxed">
             Each capability below explains what we provide, who it supports, and when a
             client typically uses it. Follow the link on any capability to read the
             complete service information.
@@ -89,9 +89,9 @@ export default function ServicesIndex() {
       {/* Capability sections */}
       <section className="py-16">
         <div className="container-editorial">
-          <ul className="divide-y divide-border border-y border-border">
+          <ul className="space-y-6">
             {capabilities.map((c) => (
-              <li key={c.href} className="grid lg:grid-cols-12 gap-8 lg:gap-12 py-12">
+              <li key={c.href} className="card-static grid lg:grid-cols-12 gap-8 lg:gap-12 p-8 lg:p-12">
                 <div className="lg:col-span-4">
                   <div className="text-xs uppercase tracking-[0.18em] text-accent mb-4">
                     {c.eyebrow}
@@ -112,19 +112,19 @@ export default function ServicesIndex() {
                     <div className="text-xs uppercase tracking-[0.15em] text-muted-foreground mb-2">
                       What we provide
                     </div>
-                    <p className="text-foreground font-light leading-relaxed">{c.what}</p>
+                    <p className="text-foreground font-normal leading-relaxed">{c.what}</p>
                   </div>
                   <div>
                     <div className="text-xs uppercase tracking-[0.15em] text-muted-foreground mb-2">
                       Who it supports
                     </div>
-                    <p className="text-muted-foreground font-light leading-relaxed">{c.who}</p>
+                    <p className="text-muted-foreground font-normal leading-relaxed">{c.who}</p>
                   </div>
                   <div>
                     <div className="text-xs uppercase tracking-[0.15em] text-muted-foreground mb-2">
                       When clients use it
                     </div>
-                    <p className="text-muted-foreground font-light leading-relaxed">{c.when}</p>
+                    <p className="text-muted-foreground font-normal leading-relaxed">{c.when}</p>
                   </div>
                 </div>
               </li>
@@ -145,13 +145,13 @@ export default function ServicesIndex() {
             </h2>
           </div>
           <div className="lg:col-span-8 space-y-5">
-            <p className="text-foreground text-lg font-light leading-relaxed">
+            <p className="text-foreground text-lg font-normal leading-relaxed">
               proHIRE resources works across a selected set of industries rather than
               every market. Our experience is concentrated in technology and software,
               financial services and fintech, healthcare and medical technology, supply
               chain and logistics, industrial and energy, and professional services.
             </p>
-            <p className="text-muted-foreground font-light leading-relaxed">
+            <p className="text-muted-foreground font-normal leading-relaxed">
               Industries are not a separate capability. They describe the sectors where we
               have the most relevant experience and the strongest network.
             </p>

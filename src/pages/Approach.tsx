@@ -107,7 +107,7 @@ export default function Approach() {
           <h1 className="font-serif text-4xl lg:text-6xl leading-[1.1] max-w-4xl">
             AI sharpens the work. Human judgment makes the call.
           </h1>
-          <div className="mt-8 max-w-3xl space-y-5 text-lg text-primary-foreground/85 font-light leading-relaxed">
+          <div className="mt-8 max-w-3xl space-y-5 text-lg text-primary-foreground/85 font-normal leading-relaxed">
             <p>
               We use technology to support research, analysis, organization, and
               execution. It helps us cover a market faster, keep records straight, and
@@ -133,26 +133,26 @@ export default function Approach() {
                 We run every engagement in four phases.
               </h2>
             </div>
-            <p className="lg:col-span-6 lg:col-start-7 lg:pt-4 text-muted-foreground font-light text-lg leading-relaxed">
+            <p className="lg:col-span-6 lg:col-start-7 lg:pt-4 text-muted-foreground font-normal text-lg leading-relaxed">
               Every engagement runs through the same four phases. We write them down so
               you know at every point what the work covers and what you should expect to
               receive.
             </p>
           </div>
-          <div className="grid md:grid-cols-2 gap-px bg-border">
+          <div className="grid md:grid-cols-2 gap-6">
             {phases.map((p) => (
-              <div key={p.n} className="bg-background p-10">
+              <div key={p.n} className="card-static p-10">
                 <div className="text-xs uppercase tracking-[0.18em] text-accent mb-6">Phase {p.n}</div>
                 <h3 className="font-serif text-2xl text-foreground mb-4">{p.h}</h3>
-                <p className="text-muted-foreground font-light leading-relaxed mb-6">{p.b}</p>
+                <p className="text-muted-foreground font-normal leading-relaxed mb-6">{p.b}</p>
                 <div className="border-t border-border pt-4 space-y-3 text-sm">
                   <div>
                     <div className="text-xs uppercase tracking-[0.15em] text-muted-foreground mb-1">What you get</div>
-                    <div className="text-foreground font-light">{p.deliverable}</div>
+                    <div className="text-foreground font-normal">{p.deliverable}</div>
                   </div>
                   <div>
                     <div className="text-xs uppercase tracking-[0.15em] text-muted-foreground mb-1">What we won't do</div>
-                    <div className="text-foreground font-light">{p.excludes}</div>
+                    <div className="text-foreground font-normal">{p.excludes}</div>
                   </div>
                 </div>
               </div>
@@ -172,7 +172,7 @@ export default function Approach() {
             {principles.map((p) => (
               <div key={p.h}>
                 <div className="font-serif text-2xl text-foreground mb-4">{p.h}</div>
-                <p className="text-muted-foreground font-light leading-relaxed">{p.b}</p>
+                <p className="text-muted-foreground font-normal leading-relaxed">{p.b}</p>
               </div>
             ))}
           </div>
@@ -189,7 +189,7 @@ export default function Approach() {
                 We do not publish rates.
               </h2>
             </div>
-            <p className="lg:col-span-6 lg:col-start-7 text-muted-foreground font-light text-lg leading-relaxed">
+            <p className="lg:col-span-6 lg:col-start-7 text-muted-foreground font-normal text-lg leading-relaxed">
               Fees vary by scope, urgency, and the shape of the engagement. We discuss
               them in conversation once we understand the work.
             </p>
@@ -200,7 +200,7 @@ export default function Approach() {
                 <div className="md:col-span-4">
                   <h3 className="font-serif text-xl text-foreground leading-snug">{p.h}</h3>
                 </div>
-                <p className="md:col-span-8 text-muted-foreground font-light leading-relaxed">{p.b}</p>
+                <p className="md:col-span-8 text-muted-foreground font-normal leading-relaxed">{p.b}</p>
               </div>
             ))}
           </div>
@@ -217,16 +217,16 @@ export default function Approach() {
                 What an engagement actually looks like, week to week.
               </h2>
             </div>
-            <p className="lg:col-span-6 lg:col-start-7 text-primary-foreground/80 font-light text-lg leading-relaxed">
+            <p className="lg:col-span-6 lg:col-start-7 text-primary-foreground/80 font-normal text-lg leading-relaxed">
               No surprise invoices, no surprise updates. Every engagement runs on the same
               rhythm, adjusted to how urgent the work is.
             </p>
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-px bg-primary-foreground/15">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {cadence.map((c) => (
-              <div key={c.h} className="bg-primary p-8">
+              <div key={c.h} className="card-static-dark p-8">
                 <h3 className="font-serif text-lg mb-3">{c.h}</h3>
-                <p className="text-primary-foreground/80 font-light text-sm leading-relaxed">{c.b}</p>
+                <p className="text-primary-foreground/80 font-normal text-sm leading-relaxed">{c.b}</p>
               </div>
             ))}
           </div>
@@ -239,7 +239,7 @@ export default function Approach() {
           <div className="lg:col-span-4">
             <div className="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-4">Network</div>
             <h2 className="font-serif text-3xl lg:text-4xl text-foreground leading-tight">Reach beyond our walls.</h2>
-            <p className="mt-4 text-muted-foreground font-light leading-relaxed">
+            <p className="mt-4 text-muted-foreground font-normal leading-relaxed">
               Partnerships built over twenty years in executive search and senior advisory.
               Used to extend client reach into board, capital, sector, and civic networks
               that don't open through cold outreach.
@@ -257,7 +257,7 @@ export default function Approach() {
                     )}
                   </h3>
                 </div>
-                <p className="md:col-span-8 text-muted-foreground font-light leading-relaxed">{n.body}</p>
+                <p className="md:col-span-8 text-muted-foreground font-normal leading-relaxed">{n.body}</p>
               </div>
             ))}
           </div>

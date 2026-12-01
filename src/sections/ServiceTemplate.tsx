@@ -3,7 +3,6 @@ import { ArrowUpRight } from "lucide-react";
 import { CTABand } from "@/sections/CTABand";
 import { Seo } from "@/components/Seo";
 import { FaqList } from "@/components/FaqList";
-import { GridFill } from "@/components/GridFill";
 
 interface Section {
   heading: string;
@@ -106,13 +105,13 @@ export const ServiceTemplate = ({
           >
             ← All capabilities
           </Link>
-          <div className="mt-6 text-xs uppercase tracking-[0.2em] text-accent mb-6">
+          <div className="mt-6 text-xs uppercase tracking-[0.2em] text-accent-on-dark mb-6">
             {eyebrow}
           </div>
           <h1 className="font-serif text-4xl lg:text-6xl leading-[1.1] max-w-4xl">
             {title}
           </h1>
-          <p className="mt-8 text-lg lg:text-xl text-primary-foreground/85 font-light max-w-3xl leading-relaxed">
+          <p className="mt-8 text-lg lg:text-xl text-primary-foreground/85 font-normal max-w-3xl leading-relaxed">
             {lead}
           </p>
         </div>
@@ -130,7 +129,7 @@ export const ServiceTemplate = ({
                 Why we provide this service.
               </h2>
             </div>
-            <div className="lg:col-span-8 text-foreground text-lg leading-relaxed font-light">
+            <div className="lg:col-span-8 text-foreground text-lg leading-relaxed font-normal">
               <p>{thesis}</p>
             </div>
           </div>
@@ -170,7 +169,7 @@ export const ServiceTemplate = ({
           </div>
           <ul className="lg:col-span-8 space-y-4">
             {whoFor.map((item) => (
-              <li key={item} className="flex gap-4 text-foreground text-lg font-light leading-relaxed border-b border-border pb-4">
+              <li key={item} className="flex gap-4 text-foreground text-lg font-normal leading-relaxed border-b border-border pb-4">
                 <span className="text-accent text-sm pt-1">·</span>
                 <span>{item}</span>
               </li>
@@ -192,17 +191,17 @@ export const ServiceTemplate = ({
               </h2>
             </div>
           </div>
-          <div className="grid md:grid-cols-2 gap-px bg-border">
+          <div className="grid md:grid-cols-2 gap-6">
             {capabilities.map((c) => (
-              <div key={c.heading} className="bg-background p-8 lg:p-10">
+              <div key={c.heading} className="card-static p-8 lg:p-10">
                 <h3 className="font-serif text-xl text-foreground mb-4">{c.heading}</h3>
                 {c.body && (
-                  <p className="text-muted-foreground font-light leading-relaxed mb-4">{c.body}</p>
+                  <p className="text-muted-foreground font-normal leading-relaxed mb-4">{c.body}</p>
                 )}
                 {c.bullets && (
                   <ul className="space-y-2">
                     {c.bullets.map((b) => (
-                      <li key={b} className="text-foreground font-light text-sm leading-relaxed flex gap-3">
+                      <li key={b} className="text-foreground font-normal text-sm leading-relaxed flex gap-3">
                         <span className="text-accent">·</span>
                         <span>{b}</span>
                       </li>
@@ -211,7 +210,6 @@ export const ServiceTemplate = ({
                 )}
               </div>
             ))}
-            <GridFill items={capabilities.length} md={2} />
           </div>
         </div>
       </section>
@@ -237,7 +235,7 @@ export const ServiceTemplate = ({
                     <div className="md:col-span-4">
                       <h3 className="font-serif text-xl text-foreground leading-snug">{d.heading}</h3>
                     </div>
-                    <p className="md:col-span-8 text-muted-foreground font-light leading-relaxed">
+                    <p className="md:col-span-8 text-muted-foreground font-normal leading-relaxed">
                       {d.body}
                     </p>
                   </li>
@@ -260,7 +258,7 @@ export const ServiceTemplate = ({
                 {rolesHeading}
               </h2>
             </div>
-            <ul className="lg:col-span-8 grid sm:grid-cols-2 gap-x-8 gap-y-3 text-foreground text-lg font-light">
+            <ul className="lg:col-span-8 grid sm:grid-cols-2 gap-x-8 gap-y-3 text-foreground text-lg font-normal">
               {rolesWeLeadOn.map((r) => (
                 <li key={r} className="border-b border-border pb-3">{r}</li>
               ))}
@@ -281,7 +279,7 @@ export const ServiceTemplate = ({
                 <h2 className="font-serif text-3xl lg:text-4xl text-foreground leading-tight">
                   We run every engagement in four phases.
                 </h2>
-                <p className="mt-4 text-muted-foreground font-light leading-relaxed">
+                <p className="mt-4 text-muted-foreground font-normal leading-relaxed">
                   Discovery, design, execution, and handover apply to every engagement in
                   this service.
                 </p>
@@ -290,7 +288,7 @@ export const ServiceTemplate = ({
                 {methodMap.map((m) => (
                   <div key={m.phase} className="py-6">
                     <div className="font-serif text-lg text-foreground mb-2">{m.phase}</div>
-                    <p className="text-muted-foreground font-light leading-relaxed">{m.body}</p>
+                    <p className="text-muted-foreground font-normal leading-relaxed">{m.body}</p>
                   </div>
                 ))}
               </div>
@@ -310,7 +308,7 @@ export const ServiceTemplate = ({
               <h2 className="font-serif text-3xl lg:text-4xl leading-tight">
                 What we will not do.
               </h2>
-              <p className="mt-4 text-primary-foreground/75 font-light leading-relaxed">
+              <p className="mt-4 text-primary-foreground/75 font-normal leading-relaxed">
                 We are direct about the work we do not take on.
               </p>
             </div>
@@ -337,19 +335,18 @@ export const ServiceTemplate = ({
                 Ways to work together
               </h2>
             </div>
-            <p className="lg:col-span-7 lg:col-start-6 text-muted-foreground font-light text-lg leading-relaxed">
+            <p className="lg:col-span-7 lg:col-start-6 text-muted-foreground font-normal text-lg leading-relaxed">
               {engagementsNote ||
                 "Every engagement has a written scope and an agreed schedule. We discuss fees in conversation once we understand the work."}
             </p>
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-border">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {engagements.map((e) => (
-              <div key={e.name} className="bg-background p-8 flex flex-col">
+              <div key={e.name} className="card-static p-8 flex flex-col">
                 <div className="font-serif text-lg text-foreground mb-3">{e.name}</div>
-                <p className="text-muted-foreground font-light text-sm leading-relaxed">{e.detail}</p>
+                <p className="text-muted-foreground font-normal text-sm leading-relaxed">{e.detail}</p>
               </div>
             ))}
-            <GridFill items={engagements.length} md={2} lg={3} />
           </div>
         </div>
       </section>
@@ -364,7 +361,7 @@ export const ServiceTemplate = ({
                 {caseNarrative.title}
               </h2>
             </div>
-            <div className="lg:col-span-8 text-foreground text-lg font-light leading-relaxed space-y-4">
+            <div className="lg:col-span-8 text-foreground text-lg font-normal leading-relaxed space-y-4">
               {caseNarrative.body.split("\n\n").map((p, i) => (
                 <p key={i}>{p}</p>
               ))}
@@ -386,9 +383,9 @@ export const ServiceTemplate = ({
             <h2 className="font-serif text-3xl lg:text-4xl mb-16 max-w-3xl leading-tight">
               Comments clients made after the work was completed.
             </h2>
-            <div className="grid md:grid-cols-2 gap-px bg-primary-foreground/15">
+            <div className="grid md:grid-cols-2 gap-6">
               {outcomes.map((o) => (
-                <article key={o.tag + o.role} className="bg-primary p-8 lg:p-10">
+                <article key={o.tag + o.role} className="card-static-dark p-8 lg:p-10">
                   <div className="text-xs uppercase tracking-[0.18em] text-accent mb-6">
                     {o.tag}
                   </div>
@@ -396,7 +393,6 @@ export const ServiceTemplate = ({
                   <div className="mt-6 text-sm text-primary-foreground/75">{o.role}</div>
                 </article>
               ))}
-              <GridFill items={outcomes.length} md={2} className="bg-primary" />
             </div>
           </div>
         </section>

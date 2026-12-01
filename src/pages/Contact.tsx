@@ -62,7 +62,7 @@ export default function Contact() {
           <h1 className="font-serif text-4xl lg:text-6xl leading-[1.1] max-w-3xl">
             Tell us what you're working on.
           </h1>
-          <p className="mt-8 text-lg text-primary-foreground/80 font-light max-w-2xl leading-relaxed">
+          <p className="mt-8 text-lg text-primary-foreground/80 font-normal max-w-2xl leading-relaxed">
             Send a few lines about where you are headed. We respond within one business day
             with a candid view of how, and whether, we can help.
           </p>
@@ -75,11 +75,11 @@ export default function Contact() {
             <div>
               <div className="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-3">Direct</div>
               <div className="font-serif text-xl text-foreground">Chris Betz</div>
-              <div className="text-muted-foreground font-light">CEO, proHIRE resources LLC</div>
-              <p className="mt-3 text-foreground font-light leading-relaxed">
+              <div className="text-muted-foreground font-normal">CEO, proHIRE resources LLC</div>
+              <p className="mt-3 text-foreground font-normal leading-relaxed">
                 Use the form to start a conversation. We respond within one business day.
               </p>
-              <p className="mt-3 text-sm text-muted-foreground font-light leading-relaxed">
+              <p className="mt-3 text-sm text-muted-foreground font-normal leading-relaxed">
                 Prefer email? Write directly to{" "}
                 <a
                   href="mailto:cbetz@prohireresources.com"
@@ -93,7 +93,7 @@ export default function Contact() {
 
             <div>
               <div className="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-3">Office</div>
-              <div className="text-foreground font-light leading-relaxed">
+              <div className="text-foreground font-normal leading-relaxed">
                 Atlanta, Georgia<br />
                 Serving clients nationally and internationally.<br />
                 Remote and on-site engagements.
@@ -102,7 +102,7 @@ export default function Contact() {
 
             <div>
               <div className="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-3">Discretion</div>
-              <p className="text-muted-foreground font-light leading-relaxed">
+              <p className="text-muted-foreground font-normal leading-relaxed">
                 All inquiries are treated as confidential. Initial consultations are
                 complimentary and without obligation.
               </p>
@@ -158,7 +158,7 @@ export default function Contact() {
             </div>
 
             <div className="space-y-2">
-              <Label htmlFor="phone" className="text-xs uppercase tracking-[0.15em] text-muted-foreground">Phone <span className="normal-case tracking-normal text-muted-foreground/70">(optional)</span></Label>
+              <Label htmlFor="phone" className="text-xs uppercase tracking-[0.15em] text-muted-foreground">Phone <span className="normal-case tracking-normal text-muted-foreground">(optional)</span></Label>
               <Input
                 id="phone"
                 type="tel"

@@ -3,7 +3,6 @@ import { ArrowUpRight } from "lucide-react";
 import { CTABand } from "@/sections/CTABand";
 import { Seo } from "@/components/Seo";
 import { FaqList } from "@/components/FaqList";
-import { GridFill } from "@/components/GridFill";
 
 const executiveServices = [
   {
@@ -122,13 +121,13 @@ export default function CareerAdvisory() {
           >
             ← All capabilities
           </Link>
-          <div className="mt-6 text-xs uppercase tracking-[0.2em] text-accent mb-6">
+          <div className="mt-6 text-xs uppercase tracking-[0.2em] text-accent-on-dark mb-6">
             Career Advisory
           </div>
           <h1 className="font-serif text-4xl lg:text-6xl leading-[1.1] max-w-4xl">
             We Help Professionals Make Better Career Decisions.
           </h1>
-          <p className="mt-8 text-lg lg:text-xl text-primary-foreground/85 font-light max-w-3xl leading-relaxed">
+          <p className="mt-8 text-lg lg:text-xl text-primary-foreground/85 font-normal max-w-3xl leading-relaxed">
             proHIRE resources supports professionals at different career stages. We advise
             executives and senior leaders on the decisions that shape the rest of their
             careers, and we help students and early career professionals establish a
@@ -149,7 +148,7 @@ export default function CareerAdvisory() {
                 Choose the path that matches your stage.
               </h2>
             </div>
-            <div className="lg:col-span-8 space-y-4 text-foreground text-lg font-light leading-relaxed">
+            <div className="lg:col-span-8 space-y-4 text-foreground text-lg font-normal leading-relaxed">
               <p>
                 Career Advisory covers two service paths on this page. Executive Career
                 Advisory supports executives, senior leaders, and experienced
@@ -194,7 +193,7 @@ export default function CareerAdvisory() {
               </h2>
             </div>
             <div className="lg:col-span-8 space-y-4">
-              <p className="text-foreground text-lg font-light leading-relaxed">
+              <p className="text-foreground text-lg font-normal leading-relaxed">
                 We advise executives, senior leaders, and experienced professionals on
                 career decisions, positioning, and how to approach a search. Chris leads
                 the work directly, and every engagement runs to a written plan.
@@ -203,7 +202,7 @@ export default function CareerAdvisory() {
                 <div className="text-xs uppercase tracking-[0.15em] text-muted-foreground mb-2">
                   Who it supports
                 </div>
-                <p className="text-muted-foreground font-light leading-relaxed">
+                <p className="text-muted-foreground font-normal leading-relaxed">
                   Sitting executives weighing an approach or an internal move, leaders
                   between roles, executives who have been asked about a board seat, and
                   senior professionals whose company is reorganizing around them.
@@ -211,14 +210,13 @@ export default function CareerAdvisory() {
               </div>
             </div>
           </div>
-          <div className="grid md:grid-cols-2 gap-px bg-border">
+          <div className="grid md:grid-cols-2 gap-6">
             {executiveServices.map((c) => (
-              <div key={c.heading} className="bg-background p-8 lg:p-10">
+              <div key={c.heading} className="card-static p-8 lg:p-10">
                 <h3 className="font-serif text-xl text-foreground mb-4">{c.heading}</h3>
-                <p className="text-muted-foreground font-light leading-relaxed">{c.body}</p>
+                <p className="text-muted-foreground font-normal leading-relaxed">{c.body}</p>
               </div>
             ))}
-            <GridFill items={executiveServices.length} md={2} />
           </div>
         </div>
       </section>
@@ -239,7 +237,7 @@ export default function CareerAdvisory() {
               </h2>
             </div>
             <div className="lg:col-span-8 space-y-4">
-              <p className="text-foreground text-lg font-light leading-relaxed">
+              <p className="text-foreground text-lg font-normal leading-relaxed">
                 We help students, recent graduates, and early career professionals build a
                 credible profile, write a resume that reflects real work, and learn how to
                 reach the people who make hiring decisions.
@@ -248,7 +246,7 @@ export default function CareerAdvisory() {
                 <div className="text-xs uppercase tracking-[0.15em] text-muted-foreground mb-2">
                   Who it supports
                 </div>
-                <p className="text-muted-foreground font-light leading-relaxed">
+                <p className="text-muted-foreground font-normal leading-relaxed">
                   High school juniors and seniors, college students competing for
                   internships, recent graduates entering the market, and parents or
                   institutions looking for structured support. We also work with high
@@ -257,14 +255,13 @@ export default function CareerAdvisory() {
               </div>
             </div>
           </div>
-          <div className="grid md:grid-cols-2 gap-px bg-border">
+          <div className="grid md:grid-cols-2 gap-6">
             {earlyServices.map((c) => (
-              <div key={c.heading} className="bg-background p-8 lg:p-10">
+              <div key={c.heading} className="card-static p-8 lg:p-10">
                 <h3 className="font-serif text-xl text-foreground mb-4">{c.heading}</h3>
-                <p className="text-muted-foreground font-light leading-relaxed">{c.body}</p>
+                <p className="text-muted-foreground font-normal leading-relaxed">{c.body}</p>
               </div>
             ))}
-            <GridFill items={earlyServices.length} md={2} />
           </div>
         </div>
       </section>
@@ -288,7 +285,7 @@ export default function CareerAdvisory() {
                     We work for you
                   </h3>
                 </div>
-                <p className="md:col-span-8 text-muted-foreground font-light leading-relaxed">
+                <p className="md:col-span-8 text-muted-foreground font-normal leading-relaxed">
                   In Career Advisory the individual is the client. Our recruiting and
                   search work is paid for by companies and stays separate from this
                   service.
@@ -300,7 +297,7 @@ export default function CareerAdvisory() {
                     Every engagement is written down
                   </h3>
                 </div>
-                <p className="md:col-span-8 text-muted-foreground font-light leading-relaxed">
+                <p className="md:col-span-8 text-muted-foreground font-normal leading-relaxed">
                   We agree the plan, the deliverables, and the schedule before the work
                   begins, and the written material stays with you afterwards.
                 </p>
@@ -311,7 +308,7 @@ export default function CareerAdvisory() {
                     The work is confidential
                   </h3>
                 </div>
-                <p className="md:col-span-8 text-muted-foreground font-light leading-relaxed">
+                <p className="md:col-span-8 text-muted-foreground font-normal leading-relaxed">
                   We do not name individual advisory clients or publish their details.
                 </p>
               </li>
@@ -321,7 +318,7 @@ export default function CareerAdvisory() {
                     We give honest advice
                   </h3>
                 </div>
-                <p className="md:col-span-8 text-muted-foreground font-light leading-relaxed">
+                <p className="md:col-span-8 text-muted-foreground font-normal leading-relaxed">
                   If we think the move you are considering is wrong for you, we will say
                   so. If a role is scoped in a way that will not work, we will help you
                   test it before you accept it.
@@ -344,21 +341,20 @@ export default function CareerAdvisory() {
                 Ways to work together
               </h2>
             </div>
-            <p className="lg:col-span-7 lg:col-start-6 text-muted-foreground font-light text-lg leading-relaxed">
+            <p className="lg:col-span-7 lg:col-start-6 text-muted-foreground font-normal text-lg leading-relaxed">
               Every engagement has a written plan and an agreed schedule. We discuss fees
               in conversation once we understand what you need.
             </p>
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-border">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {engagements.map((e) => (
-              <div key={e.name} className="bg-background p-8 flex flex-col">
+              <div key={e.name} className="card-static p-8 flex flex-col">
                 <div className="font-serif text-lg text-foreground mb-3">{e.name}</div>
-                <p className="text-muted-foreground font-light text-sm leading-relaxed">
+                <p className="text-muted-foreground font-normal text-sm leading-relaxed">
                   {e.detail}
                 </p>
               </div>
             ))}
-            <GridFill items={engagements.length} md={2} lg={3} />
           </div>
         </div>
       </section>

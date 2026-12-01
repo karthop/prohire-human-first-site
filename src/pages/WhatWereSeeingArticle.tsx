@@ -4,7 +4,6 @@ import { ArrowLeft, ArrowUpRight, Link2, Check } from "lucide-react";
 import { Seo } from "@/components/Seo";
 import { CTABand } from "@/sections/CTABand";
 import { articles, getArticleBySlug, SITE_URL } from "@/content/articles";
-import { GridFill } from "@/components/GridFill";
 
 function formatDate(iso: string) {
   const d = new Date(iso + "T00:00:00Z");
@@ -109,7 +108,7 @@ export default function WhatWereSeeingArticle() {
       <section className="py-12 lg:py-20">
         <div className="container-editorial">
           <article className="max-w-3xl mx-auto">
-            <div className="space-y-6 text-foreground text-lg font-light leading-relaxed">
+            <div className="space-y-6 text-foreground text-lg font-normal leading-relaxed">
               {article.body.map((p, i) => (
                 <p key={i}>{p}</p>
               ))}
@@ -144,12 +143,12 @@ export default function WhatWereSeeingArticle() {
             <div className="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-8">
               More for {article.audience}
             </div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-border">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {moreArticles.map((a) => (
                 <Link
                   key={a.slug}
                   to={`/what-were-seeing/${a.slug}`}
-                  className="group bg-background p-6 lg:p-8 flex flex-col hover:bg-secondary/50 transition-colors"
+                  className="group card-interactive p-6 lg:p-8 flex flex-col"
                 >
                   <div className="flex flex-wrap gap-2 mb-4">
                     <span className="text-[10px] uppercase tracking-[0.18em] px-2 py-0.5 border border-accent text-accent">
@@ -159,7 +158,7 @@ export default function WhatWereSeeingArticle() {
                   <h3 className="font-serif text-xl text-foreground leading-snug mb-3 transition-colors group-hover:text-accent">
                     {a.title}
                   </h3>
-                  <p className="text-muted-foreground font-light leading-relaxed text-sm flex-1">
+                  <p className="text-muted-foreground font-normal leading-relaxed text-sm flex-1">
                     {a.dek}
                   </p>
                   <div className="mt-4 inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-foreground">
@@ -168,7 +167,6 @@ export default function WhatWereSeeingArticle() {
                   </div>
                 </Link>
               ))}
-              <GridFill items={moreArticles.length} md={2} lg={3} />
             </div>
           </div>
         </section>

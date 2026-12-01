@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/motion/Reveal";
-import { GridFill } from "@/components/GridFill";
 
 const cases = [
   {
@@ -47,10 +46,10 @@ export const FeaturedCases = () => {
           </Reveal>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-primary-foreground/15">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {cases.map((c, i) => (
-            <Reveal key={c.role + c.tag} delay={i * 100} variant="rise">
-              <article className="bg-primary p-8 lg:p-10 flex flex-col h-full">
+            <Reveal key={c.role + c.tag} delay={i * 100} variant="rise" className="h-full">
+              <article className="card-static-dark p-8 lg:p-10 flex flex-col h-full">
                 <div className="text-xs uppercase tracking-[0.18em] text-accent mb-6">
                   {c.tag}
                 </div>
@@ -61,7 +60,6 @@ export const FeaturedCases = () => {
               </article>
             </Reveal>
           ))}
-          <GridFill items={cases.length} md={2} lg={3} className="bg-primary" />
         </div>
       </div>
     </section>

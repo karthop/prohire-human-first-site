@@ -23,7 +23,7 @@ export default function Industries() {
           <h1 className="font-serif text-4xl lg:text-6xl leading-[1.1] max-w-4xl">
             We Work Across Selected Industries.
           </h1>
-          <p className="mt-8 text-lg text-primary-foreground/80 font-light max-w-3xl leading-relaxed">
+          <p className="mt-8 text-lg text-primary-foreground/80 font-normal max-w-3xl leading-relaxed">
             proHIRE resources concentrates on a selected set of industries rather than
             every market. These are the sectors where we have the most relevant experience
             and the strongest network.
@@ -33,11 +33,11 @@ export default function Industries() {
 
       <section className="py-12">
         <div className="container-editorial">
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-border">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {industries.map((i) => (
-            <article key={i.name} className="bg-background p-10 flex flex-col">
+            <article key={i.name} className="card-static p-10 flex flex-col">
               <h2 className="font-serif text-xl text-foreground mb-4 leading-snug">{i.name}</h2>
-              <p className="text-muted-foreground font-light leading-relaxed">{i.body}</p>
+              <p className="text-muted-foreground font-normal leading-relaxed">{i.body}</p>
             </article>
           ))}
           </div>

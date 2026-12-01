@@ -102,7 +102,7 @@ export default function About() {
             <h1 className="font-serif text-4xl lg:text-6xl leading-[1.05] max-w-4xl">
               Where this approach comes from.
             </h1>
-            <p className="mt-8 text-lg lg:text-xl text-primary-foreground/80 font-light max-w-3xl leading-relaxed">
+            <p className="mt-8 text-lg lg:text-xl text-primary-foreground/80 font-normal max-w-3xl leading-relaxed">
               proHIRE resources handles separate work for separate needs. Founders, CEOs,
               and boards come to us for executive search and advisory. HR and talent leaders
               come to us for professional recruiting and help with specific talent projects.
@@ -128,15 +128,15 @@ export default function About() {
           <div className="lg:col-span-4">
             <div className="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-4">Founder</div>
             <h2 className="font-serif text-3xl lg:text-4xl text-foreground leading-tight">Chris Betz</h2>
-            <p className="mt-3 text-muted-foreground font-light">CEO, proHIRE resources LLC</p>
-            <p className="mt-6 text-sm text-muted-foreground font-light leading-relaxed">
+            <p className="mt-3 text-muted-foreground font-normal">CEO, proHIRE resources LLC</p>
+            <p className="mt-6 text-sm text-muted-foreground font-normal leading-relaxed">
               Atlanta-based. Twenty years across executive search, revenue leadership, and
               operator strategy, built inside Amazon and at some of the largest names in
               global staffing and consulting.
             </p>
           </div>
 
-          <div className="lg:col-span-8 space-y-6 text-foreground font-light text-lg leading-relaxed">
+          <div className="lg:col-span-8 space-y-6 text-foreground font-normal text-lg leading-relaxed">
             <p>
               Most of what is labeled executive search today is a sourcing process
               presented as advisory work, a database query with a polished deck. The work
@@ -182,7 +182,7 @@ export default function About() {
                 Four principles, held without exception.
               </h2>
             </div>
-            <div className="lg:col-span-7 lg:pt-4 text-muted-foreground font-light text-lg leading-relaxed">
+            <div className="lg:col-span-7 lg:pt-4 text-muted-foreground font-normal text-lg leading-relaxed">
               <p>
                 These aren't taglines. They are the filters we use to decide which
                 engagements to take, which candidates to introduce, and which advice to
@@ -191,11 +191,11 @@ export default function About() {
             </div>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-px bg-border border border-border">
+          <div className="grid md:grid-cols-2 gap-6">
             {principles.map((p) => (
-              <div key={p.title} className="bg-background p-8 lg:p-10">
+              <div key={p.title} className="card-static p-8 lg:p-10">
                 <h3 className="font-serif text-2xl text-foreground mb-3">{p.title}</h3>
-                <p className="text-muted-foreground font-light leading-relaxed">{p.body}</p>
+                <p className="text-muted-foreground font-normal leading-relaxed">{p.body}</p>
               </div>
             ))}
           </div>
@@ -224,7 +224,7 @@ export default function About() {
                   <h3 className="font-serif text-2xl lg:text-3xl text-foreground leading-tight mb-4">
                     {c.title}
                   </h3>
-                  <p className="text-muted-foreground font-light text-lg leading-relaxed">{c.body}</p>
+                  <p className="text-muted-foreground font-normal text-lg leading-relaxed">{c.body}</p>
                   <p className="mt-4 font-serif italic text-foreground/80 text-base leading-relaxed">
                     What I learned: {c.learned}
                   </p>
@@ -262,12 +262,12 @@ export default function About() {
           <div className="lg:col-span-4">
             <div className="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-4">Beyond the practice</div>
             <h2 className="font-serif text-3xl text-foreground leading-tight">Networks &amp; Civic</h2>
-            <p className="mt-4 text-muted-foreground font-light leading-relaxed">
+            <p className="mt-4 text-muted-foreground font-normal leading-relaxed">
               The communities and boards that keep the work honest, current, and connected to
               the city we call home.
             </p>
           </div>
-          <div className="lg:col-span-8 grid sm:grid-cols-2 gap-x-8 gap-y-8 text-foreground font-light leading-relaxed">
+          <div className="lg:col-span-8 grid sm:grid-cols-2 gap-x-8 gap-y-8 text-foreground font-normal leading-relaxed">
             <div>
               <div className="font-serif text-lg text-foreground">
                 <a href="https://www.linkedin.com/company/c-level-advisory-llc" target="_blank" rel="noopener noreferrer" className="hover:underline">C-Level Advisory</a>
@@ -311,7 +311,7 @@ export default function About() {
             <h2 className="font-serif text-3xl lg:text-4xl text-foreground leading-tight mb-6">
               Charli and Leo.
             </h2>
-            <p className="text-muted-foreground font-light text-lg leading-relaxed">
+            <p className="text-muted-foreground font-normal text-lg leading-relaxed">
               Chris is a firm believer that the best work happens when you're grounded at home. For him, that means time with his two rescues: Charli, a Catahoula, and Leo, a Pit Mix. They're a meaningful part of his daily rhythm and a big reason he has been a long-standing supporter of rescue adoption.
             </p>
           </div>

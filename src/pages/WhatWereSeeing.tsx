@@ -40,7 +40,7 @@ export default function WhatWereSeeing() {
           <h1 className="font-serif text-4xl lg:text-6xl leading-[1.05] max-w-4xl">
             Thinking on talent, leadership, and the work of building great organizations.
           </h1>
-          <p className="mt-8 text-lg text-primary-foreground/85 font-light max-w-3xl leading-relaxed">
+          <p className="mt-8 text-lg text-primary-foreground/85 font-normal max-w-3xl leading-relaxed">
             Field notes from inside the work, written for founders, boards, and the leaders they hire. Published when there is something worth saying, not on a content calendar.
           </p>
         </div>
@@ -88,12 +88,12 @@ export default function WhatWereSeeing() {
             </div>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-px bg-border">
+          <div className="grid md:grid-cols-2 gap-6">
             {filtered.map((a) => (
               <Link
                 key={a.slug}
                 to={`/what-were-seeing/${a.slug}`}
-                className="group bg-background p-8 lg:p-10 flex flex-col hover:bg-secondary/50 transition-colors"
+                className="group card-interactive p-8 lg:p-10 flex flex-col"
               >
                 <div className="flex flex-wrap gap-2 mb-5">
                   <span className="text-[10px] uppercase tracking-[0.18em] px-2.5 py-1 border border-accent text-accent">
@@ -109,7 +109,7 @@ export default function WhatWereSeeing() {
                 <p className="font-serif text-base text-muted-foreground leading-snug mb-4">
                   {a.dek}
                 </p>
-                <p className="text-muted-foreground font-light leading-relaxed flex-1">
+                <p className="text-muted-foreground font-normal leading-relaxed flex-1">
                   {a.body[0]}
                 </p>
                 <div className="mt-6 inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-foreground border-b border-foreground pb-1 w-fit group-hover:text-accent group-hover:border-accent transition-colors">
@@ -121,7 +121,7 @@ export default function WhatWereSeeing() {
           </div>
 
           {filtered.length === 0 && (
-            <p className="text-muted-foreground font-light text-center py-12">
+            <p className="text-muted-foreground font-normal text-center py-12">
               No pieces match these filters yet.
             </p>
           )}

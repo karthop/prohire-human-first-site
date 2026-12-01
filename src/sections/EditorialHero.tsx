@@ -23,7 +23,7 @@ export const EditorialHero = () => {
             text="We Provide Recruiting, Executive Search, and Growth Advisory for Growing Companies."
           />
           <Reveal variant="fade" delay={600}>
-            <p className="mt-8 text-lg lg:text-xl leading-relaxed text-primary-foreground/80 max-w-2xl font-light">
+            <p className="mt-8 text-lg lg:text-xl leading-relaxed text-primary-foreground/80 max-w-2xl font-normal">
               We recruit professionals and executives, build functional teams, and provide targeted advisory support when clients need experienced help.
             </p>
           </Reveal>

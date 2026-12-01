@@ -26,7 +26,7 @@ export const FaqList = ({ items, eyebrow = "Common questions", heading = "Freque
                   +
                 </span>
               </summary>
-              <p className="mt-4 text-muted-foreground font-light leading-relaxed text-lg max-w-3xl">
+              <p className="mt-4 text-muted-foreground font-normal leading-relaxed text-lg max-w-3xl">
                 {item.a}
               </p>
             </details>

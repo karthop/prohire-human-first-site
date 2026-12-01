@@ -113,13 +113,13 @@ export default function PrivateEquity() {
           >
             ← All capabilities
           </Link>
-          <div className="mt-6 text-xs uppercase tracking-[0.2em] text-accent mb-6">
+          <div className="mt-6 text-xs uppercase tracking-[0.2em] text-accent-on-dark mb-6">
             Private Equity &amp; Advisors
           </div>
           <h1 className="font-serif text-4xl lg:text-6xl leading-[1.1] max-w-4xl">
             We Help Portfolio Companies Hire the Team the Plan Depends On.
           </h1>
-          <p className="mt-8 text-lg lg:text-xl text-primary-foreground/85 font-light max-w-3xl leading-relaxed">
+          <p className="mt-8 text-lg lg:text-xl text-primary-foreground/85 font-normal max-w-3xl leading-relaxed">
             We work with private equity sponsors, portfolio company leaders, and the
             advisory firms beside them to hire the executives, functional leaders, and
             professionals a company needs after a close, a restructuring, or a leadership
@@ -160,7 +160,7 @@ export default function PrivateEquity() {
               Why we provide this support.
             </h2>
           </div>
-          <div className="lg:col-span-8 text-foreground text-lg leading-relaxed font-light">
+          <div className="lg:col-span-8 text-foreground text-lg leading-relaxed font-normal">
             <p>
               An acquisition, restructuring, or leadership transition can create hiring
               needs across multiple functions at once. A new CEO, CFO, or COO often needs
@@ -203,7 +203,7 @@ export default function PrivateEquity() {
             ].map((item) => (
               <li
                 key={item}
-                className="flex gap-4 text-foreground text-lg font-light leading-relaxed border-b border-border pb-4"
+                className="flex gap-4 text-foreground text-lg font-normal leading-relaxed border-b border-border pb-4"
               >
                 <span className="text-accent text-sm pt-1">·</span>
                 <span>{item}</span>
@@ -226,16 +226,16 @@ export default function PrivateEquity() {
               </h2>
             </div>
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-px bg-border">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {ownershipSteps.map((s) => (
-              <div key={s.num} className="bg-background p-8 lg:p-10 flex flex-col">
+              <div key={s.num} className="card-static p-8 lg:p-10 flex flex-col">
                 <div className="text-xs uppercase tracking-[0.2em] text-accent mb-4">
                   {s.num}
                 </div>
                 <h3 className="font-serif text-xl text-foreground mb-4 leading-snug">
                   {s.title}
                 </h3>
-                <p className="text-muted-foreground font-light text-sm leading-relaxed mb-6">
+                <p className="text-muted-foreground font-normal text-sm leading-relaxed mb-6">
                   {s.body}
                 </p>
                 <div className="mt-auto space-y-2">
@@ -265,7 +265,7 @@ export default function PrivateEquity() {
           <h2 className="font-serif text-2xl lg:text-3xl text-foreground leading-snug">
             An introduction you can make with confidence.
           </h2>
-          <p className="mt-6 text-foreground text-lg font-light leading-relaxed">
+          <p className="mt-6 text-foreground text-lg font-normal leading-relaxed">
             Advisory firms often see a portfolio company's people gaps before a formal
             hiring process begins. When your engagement calls for a new controller, an
             FP&amp;A leader, an operations lead, or a team to run a new process, we can
@@ -308,7 +308,7 @@ export default function PrivateEquity() {
                       {d.heading}
                     </h3>
                   </div>
-                  <p className="md:col-span-8 text-muted-foreground font-light leading-relaxed">
+                  <p className="md:col-span-8 text-muted-foreground font-normal leading-relaxed">
                     {d.body}
                   </p>
                 </li>
@@ -329,7 +329,7 @@ export default function PrivateEquity() {
               Building the leadership layer after a restructuring
             </h2>
           </div>
-          <div className="lg:col-span-8 text-foreground text-lg font-light leading-relaxed">
+          <div className="lg:col-span-8 text-foreground text-lg font-normal leading-relaxed">
             <p>
               A PE-backed commercial services company completed a restructuring and
               entered a growth phase with a new C-suite in place. We supported hiring
@@ -353,17 +353,17 @@ export default function PrivateEquity() {
                 Ways to work together
               </h2>
             </div>
-            <p className="lg:col-span-7 lg:col-start-6 text-muted-foreground font-light text-lg leading-relaxed">
+            <p className="lg:col-span-7 lg:col-start-6 text-muted-foreground font-normal text-lg leading-relaxed">
               Every engagement has a written scope, an agreed schedule, and a named lead.
               We discuss fees in conversation once we understand the roles, the timeline,
               and the hiring process.
             </p>
           </div>
-          <div className="grid md:grid-cols-2 gap-px bg-border">
+          <div className="grid md:grid-cols-2 gap-6">
             {engagements.map((e) => (
-              <div key={e.name} className="bg-background p-8 flex flex-col">
+              <div key={e.name} className="card-static p-8 flex flex-col">
                 <div className="font-serif text-lg text-foreground mb-3">{e.name}</div>
-                <p className="text-muted-foreground font-light text-sm leading-relaxed">
+                <p className="text-muted-foreground font-normal text-sm leading-relaxed">
                   {e.detail}
                 </p>
               </div>

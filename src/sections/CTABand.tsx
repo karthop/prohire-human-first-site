@@ -28,7 +28,7 @@ export const CTABand = ({
             <h2 className="font-serif text-3xl lg:text-5xl leading-tight text-foreground">
               {title}
             </h2>
-            <p className="mt-6 text-lg text-muted-foreground font-light max-w-2xl leading-relaxed">
+            <p className="mt-6 text-lg text-muted-foreground font-normal max-w-2xl leading-relaxed">
               {body}
             </p>
           </Reveal>

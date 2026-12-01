@@ -12,13 +12,13 @@ export const FounderIntro = () => {
             <h2 className="font-serif text-3xl lg:text-4xl leading-tight text-foreground mb-6">
               Chris Betz
             </h2>
-            <p className="text-muted-foreground font-light leading-relaxed">
+            <p className="text-muted-foreground font-normal leading-relaxed">
               Atlanta-based. Twenty years across executive search, growth advisory,
               and senior hiring strategy.
             </p>
           </div>
 
-          <div className="lg:col-span-7 space-y-6 text-foreground leading-relaxed font-light text-lg">
+          <div className="lg:col-span-7 space-y-6 text-foreground leading-relaxed font-normal text-lg">
             <p>
               Chris Betz brings twenty years of executive search, talent strategy, and
               growth advisory experience to proHIRE resources. He has led search and

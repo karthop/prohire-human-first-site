@@ -6,7 +6,6 @@ import { FaqList } from "@/components/FaqList";
 import { Reveal } from "@/components/motion/Reveal";
 import { MagneticButton } from "@/components/motion/MagneticButton";
 import { OptimizedImage } from "@/components/OptimizedImage";
-import { GridFill } from "@/components/GridFill";
 import prohireMark from "@/assets/proHIRE_Logo_circle_full.png";
 import rackAndRobotsLogo from "@/assets/logo-rack-and-robots.png";
 import ratchetOutreachLogo from "@/assets/logo-ratchet-outreach.png";
@@ -294,14 +293,14 @@ export default function DigitalPositioning() {
           >
             ← All capabilities
           </Link>
-          <div className="mt-6 text-xs uppercase tracking-[0.2em] text-accent mb-6">
+          <div className="mt-6 text-xs uppercase tracking-[0.2em] text-accent-on-dark mb-6">
             Digital Positioning & Web Design
           </div>
           <h1 className="font-serif text-4xl lg:text-6xl leading-[1.1] max-w-4xl">
             Positioning, branding, messaging and digital presence for companies,
             consultants, and executives.
           </h1>
-          <div className="mt-8 max-w-3xl space-y-5 text-lg lg:text-xl text-primary-foreground/85 font-light leading-relaxed">
+          <div className="mt-8 max-w-3xl space-y-5 text-lg lg:text-xl text-primary-foreground/85 font-normal leading-relaxed">
             <p>
               We work with companies, independent consultants, and expertise-driven firms
               on positioning, messaging, website design and development, executive
@@ -403,7 +402,7 @@ export default function DigitalPositioning() {
             </h2>
           </Reveal>
           <Reveal variant="rise" delay={120} className="lg:col-span-8">
-            <div className="text-foreground text-lg leading-relaxed font-light space-y-5">
+            <div className="text-foreground text-lg leading-relaxed font-normal space-y-5">
               <p>
                 Over years of working with business owners, executives, consultants and
                 professional-services leaders, we kept encountering the same disconnect:
@@ -419,14 +418,14 @@ export default function DigitalPositioning() {
                   <h3 className="md:col-span-5 font-serif text-xl text-foreground leading-snug">
                     {c.heading}
                   </h3>
-                  <p className="md:col-span-7 text-muted-foreground font-light leading-relaxed">
+                  <p className="md:col-span-7 text-muted-foreground font-normal leading-relaxed">
                     {c.body}
                   </p>
                 </li>
               ))}
             </ul>
 
-            <div className="mt-8 text-foreground text-lg leading-relaxed font-light space-y-5">
+            <div className="mt-8 text-foreground text-lg leading-relaxed font-normal space-y-5">
               <p>
                 We started doing this work because those conversations were already
                 happening.
@@ -464,16 +463,15 @@ export default function DigitalPositioning() {
               </h2>
             </Reveal>
           </div>
-          <div className="grid md:grid-cols-2 gap-px bg-border">
+          <div className="grid md:grid-cols-2 gap-6">
             {audiences.map((a) => (
-              <div key={a.heading} className="bg-background p-8 lg:p-10">
+              <div key={a.heading} className="card-static p-8 lg:p-10">
                 <h3 className="font-serif text-xl text-foreground mb-4 leading-snug">
                   {a.heading}
                 </h3>
-                <p className="text-muted-foreground font-light leading-relaxed">{a.body}</p>
+                <p className="text-muted-foreground font-normal leading-relaxed">{a.body}</p>
               </div>
             ))}
-            <GridFill items={audiences.length} md={2} />
           </div>
         </div>
       </section>
@@ -491,14 +489,13 @@ export default function DigitalPositioning() {
               </h2>
             </Reveal>
           </div>
-          <div className="grid md:grid-cols-2 gap-px bg-border">
+          <div className="grid md:grid-cols-2 gap-6">
             {capabilities.map((c) => (
-              <div key={c.heading} className="bg-background p-8 lg:p-10">
+              <div key={c.heading} className="card-static p-8 lg:p-10">
                 <h3 className="font-serif text-xl text-foreground mb-4">{c.heading}</h3>
-                <p className="text-muted-foreground font-light leading-relaxed">{c.body}</p>
+                <p className="text-muted-foreground font-normal leading-relaxed">{c.body}</p>
               </div>
             ))}
-            <GridFill items={capabilities.length} md={2} />
           </div>
         </div>
       </section>
@@ -528,7 +525,7 @@ export default function DigitalPositioning() {
                 before that produces a better-looking version of the same problem.
               </li>
             </ul>
-            <div className="mt-8 space-y-4 text-primary-foreground/85 font-light text-lg leading-relaxed">
+            <div className="mt-8 space-y-4 text-primary-foreground/85 font-normal text-lg leading-relaxed">
               <p>We will tell you which of these we think you are dealing with.</p>
               <p>
                 We do not begin with page counts, templates, or predetermined packages. We
@@ -552,7 +549,7 @@ export default function DigitalPositioning() {
                   The work, not the case study.
                 </h2>
               </Reveal>
-              <p className="lg:col-span-6 lg:col-start-7 text-muted-foreground font-light text-lg leading-relaxed">
+              <p className="lg:col-span-6 lg:col-start-7 text-muted-foreground font-normal text-lg leading-relaxed">
                 {workLead}
               </p>
             </div>
@@ -579,7 +576,7 @@ export default function DigitalPositioning() {
                     <h3 className="font-serif text-2xl lg:text-3xl text-foreground leading-snug mb-4">
                       {p.name}
                     </h3>
-                    <p className="text-muted-foreground font-light leading-relaxed">
+                    <p className="text-muted-foreground font-normal leading-relaxed">
                       {p.context}
                     </p>
                     {p.url && (
@@ -632,7 +629,7 @@ export default function DigitalPositioning() {
               <h2 className="font-serif text-3xl lg:text-4xl text-foreground leading-tight">
                 Discovery → Design → Execute → Embed.
               </h2>
-              <p className="mt-4 text-muted-foreground font-light leading-relaxed">
+              <p className="mt-4 text-muted-foreground font-normal leading-relaxed">
                 The same four phases we run everywhere else at proHIRE, applied to the
                 texture of this work.
               </p>
@@ -644,7 +641,7 @@ export default function DigitalPositioning() {
                     <span className="text-xs tracking-[0.18em] text-accent">{m.number}</span>
                     <span className="font-serif text-lg text-foreground">{m.phase}</span>
                   </div>
-                  <p className="text-muted-foreground font-light leading-relaxed">{m.body}</p>
+                  <p className="text-muted-foreground font-normal leading-relaxed">{m.body}</p>
                 </div>
               ))}
             </div>
@@ -667,7 +664,7 @@ export default function DigitalPositioning() {
             <p className="font-serif text-2xl lg:text-3xl text-foreground leading-snug border-l border-accent pl-6">
               You keep control of your website, your domain, and your accounts.
             </p>
-            <div className="mt-8 space-y-5 text-foreground text-lg font-light leading-relaxed">
+            <div className="mt-8 space-y-5 text-foreground text-lg font-normal leading-relaxed">
               <p>
                 Your domain, accounts and core digital infrastructure remain under your
                 control. We don't retain ownership of your domain or make access to your own

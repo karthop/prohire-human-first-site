@@ -117,7 +117,7 @@ export default function Privacy() {
         <div className="container-editorial grid lg:grid-cols-12 gap-16">
           <aside className="lg:col-span-4">
             <div className="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-4">On this page</div>
-            <ul className="space-y-2 text-sm text-foreground/80 font-light">
+            <ul className="space-y-2 text-sm text-foreground/80 font-normal">
               {sections.map((s) => (
                 <li key={s.heading}>{s.heading}</li>
               ))}
@@ -128,7 +128,7 @@ export default function Privacy() {
             {sections.map((s) => (
               <div key={s.heading}>
                 <h2 className="font-serif text-2xl text-foreground mb-4">{s.heading}</h2>
-                <div className="space-y-4 text-foreground/85 font-light leading-relaxed">
+                <div className="space-y-4 text-foreground/85 font-normal leading-relaxed">
                   {s.body.map((p, i) => (
                     <p key={i}>{p}</p>
                   ))}
